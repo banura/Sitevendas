@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pesquisa de Empresas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Pesquisa de Empresas</h2>
+
+  <input id="estado" placeholder="Estado (ex: PR)" />
+  <input id="cidade" placeholder="Cidade (ex: Curitiba)" />
+  <input id="mercado" placeholder="Área de mercado (ex: loja de celulares)" />
+  <input id="produto" placeholder="Produto (ex: fone de ouvido)" />
+  <input id="limite" type="number" min="1" max="30" placeholder="Quantidade de resultados (máx 30)" />
+
+  <button onclick="buscar()">Buscar</button>
+
+  <div id="resultado"></div>
+  <div id="map"></div>
+</div>
+
+<script src="https://maps.googleapis.com/maps/api/js?key=SUA_CHAVE_AQUI"></script>
+<script src="app.js"></script>
+</body>
+</html>
